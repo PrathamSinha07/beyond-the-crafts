@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Beyond the Crafts
 
 An editorial catalogue of six handmade Indian crafts, built as a responsive React app with a real, in-browser PDF brochure generator.
@@ -46,3 +47,6 @@ Photography is sourced from Wikimedia Commons and stored locally under `public/i
 ## Stack
 
 React 18 · Vite 5 · Tailwind CSS 3 · lucide-react · jsPDF · Google Fonts (Playfair Display + Inter)
+=======
+# beyond-the-crafts
+>>>>>>> e07e3350a033679fb0f68ce9c79f1e8371c5be6e
